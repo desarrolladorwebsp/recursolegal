@@ -104,6 +104,16 @@ function Footer() {
           </ul>
           <p>Atención presencial y virtual en Chile, previa coordinación.</p>
         </section>
+        <section className="footer-contact" id="datos-del-negocio" aria-labelledby="datos-negocio-pie">
+          <h2 id="datos-negocio-pie">Titular de Recurso Legal</h2>
+          <ul className="footer-links">
+            <li><strong>Razón social</strong> {site.business.legalName}</li>
+            <li><strong>RUT</strong> {site.business.taxId}</li>
+            <li><strong>Domicilio</strong> {site.business.address}</li>
+            <li><a href={`tel:${site.business.phone}`}><strong>Teléfono del negocio</strong> {site.business.phone}</a></li>
+            <li><a href={site.business.website}><strong>Sitio web</strong> {site.business.website}</a></li>
+          </ul>
+        </section>
         <div className="footer-legal">
           <p>© 2026 Recurso Legal. Todos los derechos reservados.</p>
           <a className="footer-credit" href="https://smartpro.cl/">

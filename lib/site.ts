@@ -7,6 +7,13 @@ export const site = {
   email: "contacto@recursolegal.cl",
   phone: { href: "tel:+56920431512", number: "+56 9 2043 1512" },
   whatsapp: { href: "https://wa.me/56935213992", number: "+56 9 3521 3992" },
+  business: {
+    legalName: "SERVICIOS JURÍDICOS Y COMERCIALES VIDAL Y LÓPEZ LIMITADA",
+    taxId: "77968388-5",
+    address: "CERRO EL PLOMO 5931 OF 1213 PS 12, Santiago, Las Condes 7550000, Chile",
+    phone: "+56935841793",
+    website: "https://www.recursolegal.cl/",
+  },
   location: {
     address: `${streetAddress}, ${city}`,
     streetAddress,
